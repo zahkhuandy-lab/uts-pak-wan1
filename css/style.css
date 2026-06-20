@@ -1,0 +1,597 @@
+body{
+    background-color: #050816;
+    color: white;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    
+    line-height:1.6;
+}
+   
+.logo {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+        
+    
+}
+
+
+
+
+.tect-logo {
+    color: aqua;
+}
+.logo img{
+    height: 10%;
+        width: 10%;
+}
+header{
+    margin-bottom: 30px;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #0B1120;
+    border-bottom: 1px solid rgba(0, 255, 255, 0,2);
+    
+}
+
+.navigasi {
+    display: flex;
+
+}
+.ul-navbar{
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    gap: 30px;
+   
+}
+.ul-navbar{
+    list-style-type: none;
+    font-size: 30;
+}
+.li-navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+    background-color: #555;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+
+}
+.li-navbar:hover{
+    background-color: #A855F7;
+}
+
+.color-navbar{
+    color: #3B82F6;
+}
+
+a {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    text-decoration: none;
+    transition: 0.3s;
+    
+
+}
+a:hover {
+    
+    color: #3B82F6;
+     border-radius: 5px;
+
+
+
+}
+
+.btn-daftar{
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-daftar:hover{
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* conten 1 */
+.hero{
+    width:90%;
+    max-width:1200px;
+
+    margin:70px auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:52px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#555;
+    margin-bottom:25px;
+}
+
+.hero-btn{
+    display:flex;
+    gap:15px;
+}
+
+.hero-btn a{
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.hero-btn a:first-child{
+    background:#111;
+    color:white;
+}
+
+.hero-btn a:last-child{
+    border:1px solid #111;
+}
+
+.hero-image{
+    min-height:350px;
+    border-radius:16px;
+}
+.hero-image img {
+    width: 120;
+    height: 120;
+}
+.gradient-text{
+    background: linear-gradient(
+        90deg,
+        #00D4FF,
+        #3B82F6,
+        #A855F7
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: 0 0 20px rgba(59,130,246,0.3);
+}
+
+/* stastik */
+.stats{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card-stat{
+    padding:25px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    text-align:center;
+}
+
+.card-stat h3{
+    font-size:28px;
+    border-radius: 12px;
+     background: linear-gradient(
+        90deg,
+        #00D4FF,
+        #3B82F6,
+        #A855F7
+    );
+    
+}
+
+/* =====================
+   SECTION TITLE
+===================== */
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:30px;
+}
+
+/* =====================
+   KELAS POPULER
+===================== */
+
+.kelas-populer{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+.kelas-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+
+
+.kelas-card{
+    border:1px solid #ddd;
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s;
+    background:black;
+}
+
+.kelas-card:hover{
+    transform:translateY(-5px);
+}
+
+.kelas-card img{
+    height:180px;
+    margin: auto;
+    background:#eee;
+}
+
+.kelas-card h3{
+    padding:15px 15px 5px;
+    color: white;
+}
+
+.kelas-card p{
+    padding:0 15px 20px;
+    color:#666;
+}
+
+/* footer */
+.footer{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top:80px;
+
+    border-top:1px solid #ddd;
+
+    padding:50px 5%;
+
+}
+.footer div ul{
+    list-style-type: none;
+}
+
+
+/* =====================
+   HALAMAN KELAS
+===================== */
+
+.page-header{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.page-header h1{
+    font-size:48px;
+}
+
+.kelas-page{
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:30px;
+}
+
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.filter-box{
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:20px;
+}
+
+.filter-box h3{
+    margin-bottom:15px;
+}
+
+.filter-box ul li{
+    margin-bottom:12px;
+    
+}
+
+.kelas-topbar{
+    margin-bottom:25px;
+}
+
+.kelas-topbar input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.kelas-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.filter-box ul {
+    list-style-type: none;
+}
+
+.filter-box li {
+    transition:0.4s;
+}
+
+.filter-box li:hover {
+    background-color: #3B82F6;
+    border-radius: 100px;
+}
+/* =====================
+   HALAMAN TENTANG
+===================== */
+
+.tentang{
+    width:90%;
+    max-width:1200px;
+
+    margin:60px auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.tentang h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.tentang-image{
+    min-height:300px;
+    background:#050816;
+    border-radius:12px;
+}
+
+.visi-misi{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.box{
+    border:1px solid #ddd;
+    padding:25px;
+    border-radius:12px;
+}
+
+.keunggulan{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+.keunggulan h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.fitur-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.fitur-card{
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:25px;
+    text-align:center;
+}
+
+/* =====================
+   HALAMAN KONTAK
+===================== */
+
+.kontak{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+}
+
+.form-kontak h1{
+    margin-bottom:25px;
+}
+
+.form-kontak form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-kontak input,
+.form-kontak textarea{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.form-kontak textarea{
+    min-height:150px;
+}
+
+.form-kontak button{
+    padding:15px;
+    background:#111;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.info-kontak{
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:25px;
+}
+
+.button-kontak:hover {
+    background-color: #3B82F6;
+}
+
+/* =====================
+   HALAMAN DAFTAR
+===================== */
+
+.daftar{
+    width:450px;
+    max-width:90%;
+
+    margin:70px auto;
+
+    border:1px solid #ddd;
+    border-radius:16px;
+
+    padding:35px;
+}
+
+.daftar h1{
+    margin-bottom:25px;
+}
+
+.daftar form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.daftar input{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.daftar button{
+    padding:15px;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media(max-width:992px){
+
+    .hero,
+    .tentang,
+    .kontak{
+        grid-template-columns:1fr;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .kelas-container,
+    .fitur-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .kelas-page{
+        grid-template-columns:1fr;
+    }
+
+    .kelas-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    footer{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .hero h1,
+    .tentang h1,
+    .page-header h1{
+        font-size:36px;
+    }
+
+    .stats,
+    .kelas-container,
+    .kelas-grid,
+    .fitur-grid,
+    .visi-misi,
+    footer{
+        grid-template-columns:1fr;
+    }
+
+    .testimoni-card{
+        flex-direction:column;
+        text-align:center;
+    }
+}
